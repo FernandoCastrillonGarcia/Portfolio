@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "stack": "Stack",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "contact": "Contacto",
+    "menuOpen": "Abrir menú",
+    "menuClose": "Cerrar menú",
+    "switchLanguage": "Cambiar idioma"
+  },
+  "hero": {
+    "label": "Backend Engineer & Data Scientist",
+    "name": "Fernando Castrillón",
+    "tagline": "Construyo sistemas que piensan.",
+    "line1": "Convierto la complejidad de los datos en software listo para producción.",
+    "line2": "Abierto a roles remotos de backend engineering — Estados Unidos e internacional.",
+    "ctaProjects": "Ver proyectos",
+    "ctaCV": "Descargar CV",
+    "photoAlt": "photo.jpg"
+  },
+  "about": {
+    "label": "about_me.py",
+    "heading": "Más allá de los modelos.",
+    "p1": "Soy economista e ingeniero backend. Llevo años construyendo el pipeline completo — desde el dato crudo y el scraping hasta APIs containerizadas y desplegadas en la nube. Mi trabajo abarca sistemas de pricing para seguros, detección de anomalías tributarias para el sector público, y búsqueda inmobiliaria potenciada por IA.",
+    "p2": "Mi ventaja está en entender ambos lados del sistema: la matemática y la lógica detrás del modelo, y la infraestructura que lo mantiene corriendo a escala. Trabajo con soltura con Docker, FastAPI, GCP y Azure — entregando cosas que realmente funcionan en producción.",
+    "p3": "Cuando no estoy programando, estoy enseñando. Soy profesor en la Universidad de los Andes, una de las mejores universidades de América Latina, donde enseño resolución de problemas y pensamiento computacional. Mantiene afilada mi comunicación.",
+    "p4": "Estoy basado en Bogotá (compatible con zonas horarias ET/CT), trabajando híbrido y buscando roles remotos de backend donde la complejidad de los datos sea una ventaja, no una carga.",
+    "stat1Number": "5+",
+    "stat1Label": "Años construyendo sistemas de datos",
+    "stat2Number": "11",
+    "stat2Label": "Algoritmos ML desplegados en producción",
+    "stat3Number": "3+",
+    "stat3Label": "Plataformas cloud (GCP, Azure, AWS)"
+  },
+  "stack": {
+    "label": "stack.json",
+    "heading": "Con qué trabajo.",
+    "groups": {
+      "backend": "BACKEND & APIs",
+      "data": "DATOS & ML",
+      "cloud": "CLOUD & INFRA",
+      "databases": "BASES DE DATOS",
+      "scraping": "SCRAPING & PIPELINES",
+      "research": "HERRAMIENTAS DE INVESTIGACIÓN"
+    }
+  },
+  "projects": {
+    "label": "projects/",
+    "heading": "Lo que he enviado a producción.",
+    "statusLive": "EN VIVO",
+    "statusResearch": "INVESTIGACIÓN",
+    "statusProduction": "PRODUCCIÓN",
+    "linkLive": "App en vivo",
+    "linkGithub": "GitHub",
+    "noLinks": "Trabajo de cliente — confidencial",
+    "p1": {
+      "title": "InmueblesApp",
+      "subtitle": "Buscador inmobiliario potenciado por IA",
+      "b1": "Diseñé un sistema multi-servicio: frontend en Streamlit, capa de servicio del modelo en FastAPI, base vectorial Qdrant y embeddings con Ollama — todo containerizado con Docker Compose.",
+      "b2": "Desplegado en GCP Cloud Run con CI/CD automatizado vía Cloud Build y manejo de secretos a través de GCP Secret Manager.",
+      "b3": "Soporta búsqueda en lenguaje natural sobre listings de Finca Raíz mediante búsqueda por similitud vectorial."
+    },
+    "p2": {
+      "title": "Segregación social en Twitter",
+      "subtitle": "Análisis de redes y polarización política — Colombia 2021",
+      "b1": "Recolecté y procesé millones de tweets a lo largo de 3 ventanas temporales del Paro Nacional 2021 con pipelines de scraping asíncrono.",
+      "b2": "Construí matrices de adyacencia de retweets y calculé métricas de segregación con graph-tool en una VM dedicada — analítica de grafos a gran escala.",
+      "b3": "Resultados socializados en congresos académicos. Paper en curso. Investigador principal: Prof. Tomás Rodríguez Barraquer, Universidad de los Andes."
+    },
+    "p3": {
+      "title": "Detección de anomalías tributarias",
+      "subtitle": "ML en producción para auditoría del sector público colombiano",
+      "b1": "Diseñé y desplegué 11 algoritmos de detección de anomalías para auditoría tributaria — patrones, outliers estadísticos y señales de fraude basadas en redes.",
+      "b2": "Redacté la documentación técnica y dicté capacitaciones a personal de auditoría sin perfil técnico.",
+      "b3": "Entregado como parte de un proyecto de consultoría en Quantil S.A.S para clientes del sector público colombiano."
+    }
+  },
+  "experience": {
+    "label": "experience.json",
+    "heading": "Dónde he trabajado.",
+    "items": {
+      "hdi": {
+        "range": "2025–Presente",
+        "company": "HDI Seguros",
+        "role": "Data Scientist",
+        "desc": "Construyendo modelos de pricing de frecuencia/severidad para productos de seguros patrimoniales y pymes desde cero."
+      },
+      "quantil": {
+        "range": "2023–2025",
+        "company": "Quantil S.A.S",
+        "role": "Investigador & Consultor",
+        "desc": "Sistemas ML en producción, despliegue en la nube, migración de sistemas legados y plataformas de datos empresariales."
+      },
+      "cede": {
+        "range": "2023–2024",
+        "company": "CEDE, Uniandes",
+        "role": "Asistente de Investigación",
+        "desc": "Análisis de redes sociales a gran escala a partir de datos de Twitter."
+      },
+      "selia": {
+        "range": "Jun–Ago 2023",
+        "company": "Selia",
+        "role": "Proyectos Especiales",
+        "desc": "Analítica de growth, herramientas de adquisición de usuarios y automatización interna."
+      },
+      "caf": {
+        "range": "Jun–Ago 2022",
+        "company": "CAF (Banco de Desarrollo de Am. Lat.)",
+        "role": "Practicante",
+        "desc": "Seguimiento de datos macroeconómicos para Colombia y Panamá."
+      }
+    }
+  },
+  "teaching": {
+    "label": "academia/",
+    "heading": "Docencia e Investigación.",
+    "intro": "Junto a la ingeniería, enseño en la Universidad de los Andes — consistentemente entre las mejores universidades de América Latina. Enseñar mantiene afilado mi pensamiento y clara mi comunicación.",
+    "teachingTitle": "Docencia",
+    "courses": {
+      "principal": {
+        "role": "Profesor Principal — Pensando Problemas",
+        "years": "2025–Presente",
+        "uni": "Universidad de los Andes"
+      },
+      "ta_python": {
+        "role": "Monitor — Introducción a Python",
+        "years": "2024–Presente",
+        "uni": "Universidad de los Andes"
+      },
+      "ta_thinking": {
+        "role": "Monitor — Pensando Problemas",
+        "years": "2023–2024",
+        "uni": "Universidad de los Andes"
+      },
+      "ta_econ": {
+        "role": "Monitor — Econometría II",
+        "years": "2020–2022",
+        "uni": "Universidad de los Andes"
+      }
+    },
+    "researchTitle": "Investigación",
+    "research": {
+      "title": "Segregación social y polarización política",
+      "status": "Paper en curso",
+      "summary1": "Estudio cuantitativo sobre cómo la polarización política se traduce en segregación medible en redes sobre Twitter durante el Paro Nacional 2021 en Colombia.",
+      "summary2": "Combina scraping asíncrono a escala, construcción del grafo de retweets y métricas de segregación calculadas con graph-tool en una VM dedicada.",
+      "summary3": "Hallazgos socializados en congresos académicos. Manuscrito en curso.",
+      "advisor": "Asesor: Prof. Tomás Rodríguez Barraquer — PhD Stanford"
+    }
+  },
+  "contact": {
+    "heading": "Construyamos algo.",
+    "subtext": "Abierto a roles de backend engineering — remoto, zonas horarias de EE. UU. e internacional. También abierto a consultoría y colaboraciones de investigación.",
+    "email": "Correo",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "footer": "© 2025 Fernando Castrillón · Hecho con Next.js · Desplegado en Vercel"
+  }
+}
