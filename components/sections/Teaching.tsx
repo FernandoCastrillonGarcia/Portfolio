@@ -5,6 +5,8 @@ import { motion } from "framer-motion";
 import { GraduationCap, BookOpen } from "lucide-react";
 import SectionLabel from "@/components/ui/SectionLabel";
 import SectionHeading from "@/components/ui/SectionHeading";
+import Section from "@/components/ui/Section";
+import StatusPill from "@/components/ui/StatusPill";
 
 const courses = ["principal", "ta_python", "ta_thinking", "ta_econ"] as const;
 
@@ -12,7 +14,7 @@ export default function Teaching() {
   const t = useTranslations("teaching");
 
   return (
-    <section id="teaching" className="anchor-offset px-6 py-24 md:py-32">
+    <Section id="teaching" tone="warm" glow="warm" className="px-6 py-24 md:py-32">
       <div className="mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -84,9 +86,7 @@ export default function Teaching() {
                 <h4 className="font-serif text-2xl text-offwhite">
                   {t("research.title")}
                 </h4>
-                <span className="inline-block font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/30">
-                  {t("research.status")}
-                </span>
+                <StatusPill variant="research">{t("research.status")}</StatusPill>
               </div>
 
               <div className="space-y-3 text-offwhite/80 text-sm md:text-base leading-relaxed">
@@ -104,6 +104,6 @@ export default function Teaching() {
           </motion.div>
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

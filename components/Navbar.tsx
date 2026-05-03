@@ -39,10 +39,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 backdrop-blur-xl backdrop-saturate-150 border-b ${
         scrolled
-          ? "bg-bg/85 backdrop-blur-md border-b border-border"
-          : "bg-transparent"
+          ? "bg-white/[0.04] border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
+          : "bg-white/[0.02] border-white/5"
       }`}
     >
       <nav className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">

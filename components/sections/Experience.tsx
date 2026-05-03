@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import SectionLabel from "@/components/ui/SectionLabel";
 import SectionHeading from "@/components/ui/SectionHeading";
 import TimelineItem from "@/components/ui/TimelineItem";
+import Section from "@/components/ui/Section";
 
 const items = ["hdi", "quantil", "cede", "selia", "caf"] as const;
 
@@ -12,7 +13,7 @@ export default function Experience() {
   const t = useTranslations("experience");
 
   return (
-    <section id="experience" className="anchor-offset px-6 py-24 md:py-32">
+    <Section id="experience" tone="cool" glow="cool" className="px-6 py-24 md:py-32">
       <div className="mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -37,6 +38,6 @@ export default function Experience() {
           ))}
         </ul>
       </div>
-    </section>
+    </Section>
   );
 }

@@ -6,12 +6,13 @@ import SectionLabel from "@/components/ui/SectionLabel";
 import SectionHeading from "@/components/ui/SectionHeading";
 import ProjectCard from "@/components/ui/ProjectCard";
 import ProjectDiagram from "./ProjectDiagram";
+import Section from "@/components/ui/Section";
 
 export default function Projects() {
   const t = useTranslations("projects");
 
   return (
-    <section id="projects" className="anchor-offset px-6 py-24 md:py-32">
+    <Section id="projects" tone="neutral" glow="red" className="px-6 py-24 md:py-32">
       <div className="mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -88,6 +89,6 @@ export default function Projects() {
           />
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

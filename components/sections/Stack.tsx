@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import SectionLabel from "@/components/ui/SectionLabel";
 import SectionHeading from "@/components/ui/SectionHeading";
 import TechBadge from "@/components/ui/TechBadge";
+import Section from "@/components/ui/Section";
 
 const groups: { key: string; items: string[] }[] = [
   {
@@ -59,7 +60,7 @@ export default function Stack() {
   const t = useTranslations("stack");
 
   return (
-    <section id="stack" className="anchor-offset px-6 py-24 md:py-32">
+    <Section id="stack" tone="cool" glow="cool" className="px-6 py-24 md:py-32">
       <div className="mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -94,6 +95,6 @@ export default function Stack() {
           ))}
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

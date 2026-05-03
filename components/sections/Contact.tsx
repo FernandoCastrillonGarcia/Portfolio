@@ -3,12 +3,13 @@
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { Mail, Linkedin, Github } from "lucide-react";
+import Section from "@/components/ui/Section";
 
 export default function Contact() {
   const t = useTranslations("contact");
 
   return (
-    <section id="contact" className="anchor-offset px-6 py-24 md:py-32">
+    <Section id="contact" tone="neutral" glow="red" className="px-6 py-24 md:py-32">
       <div className="mx-auto max-w-3xl text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -56,6 +57,6 @@ export default function Contact() {
           </div>
         </motion.div>
       </div>
-    </section>
+    </Section>
   );
 }

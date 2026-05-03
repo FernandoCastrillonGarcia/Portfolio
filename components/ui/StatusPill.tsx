@@ -1,9 +1,9 @@
 type Variant = "live" | "research" | "production";
 
 const styles: Record<Variant, string> = {
-  live: "bg-green-500/10 text-green-400 border-green-500/30",
-  research: "bg-blue-500/10 text-blue-400 border-blue-500/30",
-  production: "bg-orange-500/10 text-orange-400 border-orange-500/30",
+  live: "bg-success/10 text-success border-success/30",
+  research: "bg-accent-cool/10 text-accent-cool border-accent-cool/30",
+  production: "bg-accent-warm/10 text-accent-warm border-accent-warm/30",
 };
 
 export default function StatusPill({

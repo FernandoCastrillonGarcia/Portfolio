@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
 import DotGrid from "./DotGrid";
+import Section from "@/components/ui/Section";
 
 export default function Hero() {
   const t = useTranslations("hero");
@@ -17,9 +18,11 @@ export default function Hero() {
   };
 
   return (
-    <section
+    <Section
       id="hero"
-      className="anchor-offset relative min-h-screen flex items-center px-6 pt-24 pb-16"
+      tone="neutral"
+      glow="red"
+      className="min-h-screen flex items-center px-6 pt-24 pb-16"
     >
       <DotGrid />
       <div className="mx-auto max-w-6xl w-full grid md:grid-cols-5 gap-10 items-center">
@@ -29,20 +32,23 @@ export default function Hero() {
           transition={{ duration: 0.6, ease: "easeOut" }}
           className="md:col-span-3 space-y-6"
         >
-          <p className="font-mono text-sm text-accent">{t("label")}</p>
-
-          <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl text-offwhite leading-[1.05] tracking-tight">
-            {t("name")}
+          <h1 className="font-sans font-semibold text-5xl md:text-7xl text-offwhite tracking-tight leading-none">
+            {/* TODO: i18n */}
+            Fernando Castrillón
           </h1>
 
-          <p className="font-serif italic text-xl md:text-2xl text-muted">
-            {t("tagline")}
+          <p className="font-sans font-light text-xl md:text-2xl text-offwhite/75 leading-relaxed">
+            {/* TODO: i18n */}
+            I see problems from every angle.
+            <br />
+            {/* TODO: i18n */}
+            Curiosity is a hard habit to break.
           </p>
 
-          <div className="space-y-2 text-offwhite/80 text-base md:text-lg max-w-xl">
-            <p>{t("line1")}</p>
-            <p className="text-muted">{t("line2")}</p>
-          </div>
+          <p className="font-mono font-normal text-xs md:text-sm text-muted tracking-widest uppercase mt-6">
+            {/* TODO: i18n */}
+            Educator · Data Scientist · Engineer
+          </p>
 
           <div className="flex flex-wrap gap-4 pt-4">
             <button
@@ -60,6 +66,11 @@ export default function Hero() {
               <Download size={16} /> {t("ctaCV")}
             </a>
           </div>
+
+          <p className="font-mono font-normal text-xs text-muted/70">
+            {/* TODO: i18n */}
+            Available for remote roles — US & international
+          </p>
         </motion.div>
 
         <motion.div
@@ -79,6 +90,6 @@ export default function Hero() {
           </div>
         </motion.div>
       </div>
-    </section>
+    </Section>
   );
 }

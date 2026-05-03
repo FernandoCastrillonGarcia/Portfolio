@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import SectionLabel from "@/components/ui/SectionLabel";
 import SectionHeading from "@/components/ui/SectionHeading";
+import Section from "@/components/ui/Section";
 
 export default function About() {
   const t = useTranslations("about");
@@ -15,7 +16,7 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="anchor-offset px-6 py-24 md:py-32">
+    <Section id="about" tone="warm" glow="warm" className="px-6 py-24 md:py-32">
       <div className="mx-auto max-w-6xl grid md:grid-cols-2 gap-12 md:gap-16">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -74,6 +75,6 @@ export default function About() {
           </div>
         </motion.div>
       </div>
-    </section>
+    </Section>
   );
 }

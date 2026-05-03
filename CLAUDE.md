@@ -15,8 +15,17 @@ background. Target audience: international tech recruiters
 - Deployed on Vercel
 
 ## Design Rules — Never Break These
-- Dark mode only. Background is always #0d0d0d.
-- Accent color is #CC2936 (red). Do not substitute it.
+- Dark mode only. Section backgrounds use the tonal ladder:
+  `bg` `#0d0d0d` (neutral), `bg-cool` `#0c0f12`, `bg-warm` `#110e0c`.
+  Never use a non-token background.
+- Brand-primary accent is `#CC2936` (red) — CTAs, brand moments,
+  selection, link underlines. Supporting accents `accent-cool`
+  `#4DB8E8` (topical: code/data/research) and `accent-warm`
+  `#E8A23A` (topical: teaching/human) are used one-per-surface.
+  `success` `#3FB97A` is reserved for live/positive status pills.
+- All landing-page section wrappers go through
+  `components/ui/Section.tsx`. Do not hand-roll `<section>`
+  backgrounds.
 - Headings: Playfair Display (serif)
 - Body: Inter
 - Code/badges/labels: JetBrains Mono (monospace)
