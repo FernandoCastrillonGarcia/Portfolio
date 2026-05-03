@@ -18,8 +18,8 @@ type FaceData = {
   icon: ReactNode;
 };
 
-const HALF = 110;
-const SIZE = 220;
+const HALF = "calc(var(--cube-size) / 2)";
+const SIZE = "var(--cube-size)";
 
 function BackendIcon() {
   return (
@@ -148,10 +148,10 @@ const FACES: FaceData[] = [
 ];
 
 const FACE_TRANSFORMS: string[] = [
-  `translateZ(${HALF}px)`,
-  `rotateY(90deg) translateZ(${HALF}px)`,
-  `rotateY(180deg) translateZ(${HALF}px)`,
-  `rotateY(-90deg) translateZ(${HALF}px)`,
+  `translateZ(${HALF})`,
+  `rotateY(90deg) translateZ(${HALF})`,
+  `rotateY(180deg) translateZ(${HALF})`,
+  `rotateY(-90deg) translateZ(${HALF})`,
 ];
 
 function lerp(a: number, b: number, t: number): number {
@@ -200,7 +200,7 @@ export default function HeroCube() {
         }
       }
 
-      cube.style.transform = `rotateX(-18deg) rotateY(${s.rotY}deg)`;
+      cube.style.transform = `rotateY(${s.rotY}deg)`;
 
       const norm = ((-s.rotY % 360) + 360) % 360;
       const face = Math.round(norm / 90) % 4;
@@ -312,7 +312,7 @@ export default function HeroCube() {
   };
 
   return (
-    <div className="flex flex-col items-center gap-4">
+    <div className="w-full flex flex-col items-center gap-8 [--cube-size:160px] md:[--cube-size:190px] lg:[--cube-size:220px]">
       <motion.div
         initial={{ opacity: 0, scale: 0.85 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -324,7 +324,7 @@ export default function HeroCube() {
           onMouseEnter={onMouseEnter}
           onMouseLeave={onMouseLeave}
           style={{
-            perspective: "900px",
+            perspective: `calc(${SIZE} * 4)`,
             width: SIZE,
             height: SIZE,
             cursor: grabbing ? "grabbing" : "grab",
@@ -339,7 +339,7 @@ export default function HeroCube() {
               position: "relative",
               transformStyle: "preserve-3d",
               willChange: "transform",
-              transform: "rotateX(-18deg) rotateY(0deg)",
+              transform: "rotateY(0deg)",
             }}
           >
             {FACES.map((f, idx) => (
@@ -354,7 +354,7 @@ export default function HeroCube() {
                 border: "1px solid rgba(255,255,255,0.05)",
                 borderRadius: 4,
                 backfaceVisibility: "hidden",
-                transform: `rotateX(90deg) translateZ(${HALF}px)`,
+                transform: `rotateX(90deg) translateZ(${HALF})`,
               }}
             />
             <div
@@ -366,7 +366,7 @@ export default function HeroCube() {
                 border: "1px solid rgba(255,255,255,0.05)",
                 borderRadius: 4,
                 backfaceVisibility: "hidden",
-                transform: `rotateX(-90deg) translateZ(${HALF}px)`,
+                transform: `rotateX(-90deg) translateZ(${HALF})`,
               }}
             />
           </div>

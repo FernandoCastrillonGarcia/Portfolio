@@ -26,7 +26,7 @@ export default function Hero() {
       className="min-h-screen flex items-center px-6 pt-24 pb-16"
     >
       <DotGrid />
-      <div className="mx-auto max-w-6xl w-full grid md:grid-cols-5 gap-10 items-center">
+      <div className="mx-auto max-w-6xl w-full grid md:grid-cols-5 gap-10 items-end">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}

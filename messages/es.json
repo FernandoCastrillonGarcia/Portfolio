@@ -22,17 +22,14 @@
   "about": {
     "label": "about_me.py",
     "heading": "Más allá de los modelos.",
-    "p1": "Soy economista e ingeniero backend. Llevo años construyendo el pipeline completo — desde el dato crudo y el scraping hasta APIs containerizadas y desplegadas en la nube. Mi trabajo abarca sistemas de pricing para seguros, detección de anomalías tributarias para el sector público, y búsqueda inmobiliaria potenciada por IA.",
-    "p2": "Mi ventaja está en entender ambos lados del sistema: la matemática y la lógica detrás del modelo, y la infraestructura que lo mantiene corriendo a escala. Trabajo con soltura con Docker, FastAPI, GCP y Azure — entregando cosas que realmente funcionan en producción.",
-    "p3": "Cuando no estoy programando, estoy enseñando. Soy profesor en la Universidad de los Andes, una de las mejores universidades de América Latina, donde enseño resolución de problemas y pensamiento computacional. Mantiene afilada mi comunicación.",
-    "p4": "Estoy basado en Bogotá (compatible con zonas horarias ET/CT), trabajando híbrido y buscando roles remotos de backend donde la complejidad de los datos sea una ventaja, no una carga.",
-    "stat1Number": "5+",
+    "p1": "<Economista de formación, con trayectoria en proyectos de datos aplicados en sector público y privado. Mi experiencia abarca desde análisis en entidades públicas hasta despliegue de modelos en producción, trabajando con equipos técnicos y no técnicos en sectores muy distintos. Actualmente también ejerzo como profesor en la Universidad de los Andes. Me interesa trabajar en problemas donde los datos y la ingeniería tienen consecuencias concretas."
+    "stat1Number": "3+",
     "stat1Label": "Años construyendo sistemas de datos",
-    "stat2Number": "11",
-    "stat2Label": "Algoritmos ML desplegados en producción",
+    "stat2Number": "1000 M",
+    "stat2Label": "Ingresos generados por proyectos de consultoría",
     "stat3Number": "3+",
     "stat3Label": "Plataformas cloud (GCP, Azure, AWS)"
-  },
+  }
   "stack": {
     "label": "stack.json",
     "heading": "Con qué trabajo.",
