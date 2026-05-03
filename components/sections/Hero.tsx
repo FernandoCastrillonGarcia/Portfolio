@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
 import DotGrid from "./DotGrid";
+import HeroCube from "./HeroCube";
 import Section from "@/components/ui/Section";
 
 export default function Hero() {
@@ -79,15 +80,7 @@ export default function Hero() {
           transition={{ duration: 0.7, ease: "easeOut", delay: 0.15 }}
           className="md:col-span-2 flex justify-center md:justify-end"
         >
-          <div className="relative">
-            <div className="absolute inset-0 rounded-full ring-2 ring-accent/40 blur-[2px]" />
-            <div className="relative w-[220px] h-[220px] sm:w-[260px] sm:h-[260px] md:w-[280px] md:h-[280px] rounded-full ring-2 ring-accent/60 overflow-hidden bg-surface flex items-center justify-center">
-              {/* Replace with: <Image src="/photo.jpg" alt="Fernando Castrillón" fill className="object-cover" /> */}
-              <span className="font-mono text-sm text-muted">
-                {t("photoAlt")}
-              </span>
-            </div>
-          </div>
+          <HeroCube />
         </motion.div>
       </div>
     </Section>
